@@ -4,7 +4,7 @@ import Problem from '../components/ledgent/Problem';
 import Features from '../components/ledgent/Features';
 import HowItWorks from '../components/ledgent/HowItWorks';
 import Deploy from '../components/ledgent/Deploy';
-import OpenSource from '../components/ledgent/OpenSource';
+import Access from '../components/ledgent/Access';
 import Faq from '../components/ledgent/Faq';
 
 const Ledgent = () => {
@@ -21,7 +21,7 @@ const Ledgent = () => {
             <Features />
             <HowItWorks />
             <Deploy />
-            <OpenSource />
+            <Access />
             <Faq />
         </div>
     );
