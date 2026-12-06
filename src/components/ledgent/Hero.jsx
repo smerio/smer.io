@@ -1,7 +1,8 @@
 import classes from './Hero.module.css';
-import { FaTelegramPlane, FaGithub } from 'react-icons/fa';
+import { FaTelegramPlane } from 'react-icons/fa';
+import { FiMail } from 'react-icons/fi';
 import ChatMockup from './ChatMockup';
-import { LEDGENT_REPO } from './constants';
+import { LEDGENT_ACCESS_MAILTO } from './constants';
 
 const heroMessages = [
     { from: 'user', text: 'Bought 1215 USDT using 94000 RUB on Binance P2P, May 7' },
@@ -25,12 +26,10 @@ const Hero = () => {
                     </p>
                     <div className={classes.actions}>
                         <a
-                            href={LEDGENT_REPO}
-                            target="_blank"
-                            rel="noreferrer"
+                            href={LEDGENT_ACCESS_MAILTO}
                             className={`${classes.btn} ${classes.primary}`}
                         >
-                            <FaGithub /> View on GitHub
+                            <FiMail /> Request access
                         </a>
                         <a
                             href="#deploy"

@@ -1,7 +1,7 @@
 import classes from './Deploy.module.css';
 import { FiTerminal, FiDollarSign, FiZap } from 'react-icons/fi';
 
-const deployScript = `git clone https://github.com/smerio/ledgent
+const deployScript = `# in the repository, once you have access
 cp .env.example .env                # fill in tokens
 cp terraform/terraform.tfvars.example terraform/terraform.tfvars
 cd terraform && terraform init && terraform apply
@@ -49,7 +49,7 @@ const Deploy = () => {
                 </div>
 
                 <p className={classes.fineprint}>
-                    Prerequisites: an AWS account, a Telegram bot token from @BotFather, and an LLM API key.
+                    Prerequisites: access to the private repository (<a href="#access">request it below</a>), an AWS account, a Telegram bot token from @BotFather, and an LLM API key.
                 </p>
             </div>
         </section>
